@@ -1,0 +1,86 @@
+2026-05-12 21:00:28,874 - INFO - Cliente registrado correctamente.
+2026-05-12 21:02:49,000 - ERROR - El correo no es válido.
+Traceback (most recent call last):
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 298, in ejecutar_seguro
+    funcion()
+    ~~~~~~~^^
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 192, in registrar_cliente
+    cliente = Cliente(codigo, nombre, correo)
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 38, in __init__
+    raise ErrorDatos("El correo no es válido.")
+ErrorDatos: El correo no es válido.
+2026-05-12 21:05:38,323 - INFO - Servicio creado correctamente.
+2026-05-12 21:08:14,163 - ERROR - El precio debe ser mayor que cero.
+Traceback (most recent call last):
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 298, in ejecutar_seguro
+    funcion()
+    ~~~~~~~^^
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 212, in crear_servicio
+    servicio = ReservaSala(codigo, nombre, precio)
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 56, in __init__
+    raise ErrorDatos("El precio debe ser mayor que cero.")
+ErrorDatos: El precio debe ser mayor que cero.
+2026-05-12 21:10:14,224 - INFO - Servicio creado correctamente.
+2026-05-12 21:21:48,083 - ERROR - invalid literal for int() with base 10: 's4'
+Traceback (most recent call last):
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 298, in ejecutar_seguro
+    funcion()
+    ~~~~~~~^^
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 235, in crear_reserva
+    pos_cliente = int(input("Número del cliente: ")) - 1
+                  ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 's4'
+2026-05-12 21:22:24,664 - INFO - Servicio creado correctamente.
+2026-05-12 21:26:50,063 - INFO - Reserva creada correctamente.
+2026-05-12 21:27:43,987 - ERROR - Error al procesar reserva: La reserva debe estar confirmada antes de procesarse.
+2026-05-12 21:27:43,988 - INFO - Intento de procesamiento finalizado.
+2026-05-12 21:27:43,989 - ERROR - La reserva debe estar confirmada antes de procesarse.
+Traceback (most recent call last):
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 298, in ejecutar_seguro
+    funcion()
+    ~~~~~~~^^
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 270, in procesar_reserva
+    print(reservas[pos].procesar())
+          ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 137, in procesar
+    raise ErrorReserva("La reserva debe estar confirmada antes de procesarse.")
+ErrorReserva: La reserva debe estar confirmada antes de procesarse.
+2026-05-12 21:28:04,066 - INFO - Reserva confirmada correctamente.
+2026-05-12 21:28:04,067 - INFO - Intento de confirmación finalizado.
+2026-05-12 21:29:07,425 - INFO - Reserva procesada por valor de 2142.0
+2026-05-12 21:29:07,426 - INFO - Intento de procesamiento finalizado.
+2026-05-12 21:29:55,554 - INFO - Reserva procesada por valor de 2142.0
+2026-05-12 21:29:55,554 - INFO - Intento de procesamiento finalizado.
+2026-05-12 21:30:18,037 - INFO - Reserva cancelada correctamente.
+2026-05-12 21:53:08,279 - ERROR - La duración de la reserva no es válida.
+Traceback (most recent call last):
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 298, in ejecutar_seguro
+    funcion()
+    ~~~~~~~^^
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 246, in crear_reserva
+    reserva = Reserva(cliente, servicio, horas)
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 107, in __init__
+    raise ErrorReserva("La duración de la reserva no es válida.")
+ErrorReserva: La duración de la reserva no es válida.
+2026-05-12 21:53:56,101 - INFO - Servicio marcado como no disponible.
+2026-05-12 21:55:16,839 - INFO - Reserva creada correctamente.
+2026-05-12 21:55:46,601 - ERROR - Error al confirmar reserva: El servicio no está disponible.
+2026-05-12 21:55:46,601 - INFO - Intento de confirmación finalizado.
+2026-05-12 21:55:46,601 - ERROR - No se pudo confirmar la reserva.
+Traceback (most recent call last):
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 120, in confirmar
+    raise ErrorReserva("El servicio no está disponible.")
+ErrorReserva: El servicio no está disponible.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 298, in ejecutar_seguro
+    funcion()
+    ~~~~~~~^^
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 260, in confirmar_reserva
+    print(reservas[pos].confirmar())
+          ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\lebii\Desktop\UNAD\4to Semestre\programación\SOFTWARE FJ\SOFTWARE_FJ.py", line 124, in confirmar
+    raise ErrorReserva("No se pudo confirmar la reserva.") from error
+ErrorReserva: No se pudo confirmar la reserva.
